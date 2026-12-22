@@ -1,0 +1,2 @@
+openpyxl>=3.1.0
+zhdate>=0.1
